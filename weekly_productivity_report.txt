@@ -1,0 +1,18 @@
+Weekly Productivity Summary Report
+Target Audience: Member Engagement Team Lead
+Program: Lifestyle and Condition Coaching
+
+Telephony Metrics (Five9):
+Total System Dials: 500
+Total Outbound Dials: 458
+
+Engagement Metrics (Epic):
+Total EHR Interactions Logged: 500
+Unique Members Documented: 500
+Average Engagement Duration: 6.83 minutes
+
+Enrollment Metrics:
+Successful Enrollments: 90
+Declined Enrollments: 15
+Decline to Enrollment Ratio: 16.7% (Target: ~20.0%)
+Overall Conversion Rate: 19.65%

@@ -1,0 +1,501 @@
+Call_ID,Agent_Name,Call_Date,Call_Type,Disposition,Call_Duration_Seconds
+83403ab7,Associate_Mock,2026-08-09,Outbound,Opt out,1159
+66902d96,Associate_Mock,2026-08-13,Inbound,Did not verify,838
+1ac51b72,Associate_Mock,2026-08-10,Outbound,Opt out,795
+d8717dbe,Associate_Mock,2026-08-15,Outbound,Left voice mail,37
+5c497668,Associate_Mock,2026-08-12,Outbound,No answer (vm full/busy),26
+21575326,Associate_Mock,2026-08-14,Outbound,Requested future call back,740
+36b1ea32,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),37
+69220a91,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),21
+bb3652a8,Associate_Mock,2026-08-10,Inbound,Scheduled group coaching series,1214
+d51e3ab4,Associate_Mock,2026-08-15,Inbound,Scheduled appointment,1168
+7a70132e,Associate_Mock,2026-08-14,Outbound,Scheduled appointment,1067
+6e816ae9,Associate_Mock,2026-08-10,Inbound,Scheduled appointment,792
+c3950175,Associate_Mock,2026-08-13,Inbound,Live transfer,1192
+48d8beda,Associate_Mock,2026-08-14,Outbound,Left voice mail,5
+4e2f35c1,Associate_Mock,2026-08-10,Outbound,Requested future call back,1193
+36f9dfc6,Associate_Mock,2026-08-13,Outbound,Declined,136
+90f7798d,Associate_Mock,2026-08-14,Outbound,No answer (vm full/busy),26
+96b59727,Associate_Mock,2026-08-10,Outbound,Scheduled group coaching series,1412
+ea1f59c1,Associate_Mock,2026-08-12,Outbound,Requested future call back,465
+1775ec78,Associate_Mock,2026-08-15,Outbound,Requested future call back,621
+ae6b3b92,Associate_Mock,2026-08-10,Outbound,Left voice mail,44
+fe82d152,Associate_Mock,2026-08-10,Outbound,Left voice mail,28
+2dbf7373,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),40
+6455a169,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),15
+212dbc27,Associate_Mock,2026-08-09,Outbound,Opt out,299
+dafaf464,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),41
+e43f3d2c,Associate_Mock,2026-08-10,Outbound,No answer (vm full/busy),24
+bd648466,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),40
+4f1b9bee,Associate_Mock,2026-08-11,Outbound,Left voice mail,38
+5b84851d,Associate_Mock,2026-08-12,Outbound,Left voice mail,43
+c27313a4,Associate_Mock,2026-08-14,Outbound,Opt out,1244
+c97d13da,Associate_Mock,2026-08-09,Outbound,Left voice mail,32
+318eb880,Associate_Mock,2026-08-10,Outbound,Opt out,1273
+9920b87c,Associate_Mock,2026-08-15,Outbound,Did not verify,759
+f9a2e8b8,Associate_Mock,2026-08-14,Outbound,No answer (vm full/busy),32
+5604b708,Associate_Mock,2026-08-14,Outbound,Did not verify,1354
+da72ccac,Associate_Mock,2026-08-11,Inbound,Scheduled appointment,901
+5ff65d38,Associate_Mock,2026-08-14,Outbound,No answer (vm full/busy),12
+2d6220b4,Associate_Mock,2026-08-15,Outbound,Opt out,884
+7786ce9a,Associate_Mock,2026-08-10,Outbound,Opt out,334
+9815ce99,Associate_Mock,2026-08-10,Outbound,No answer (vm full/busy),33
+40aa87ab,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),26
+a3c2b131,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),37
+77102563,Associate_Mock,2026-08-12,Outbound,Did not verify,805
+bd53ac8f,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),16
+2fe676a1,Associate_Mock,2026-08-14,Outbound,Scheduled appointment,1160
+1adc649e,Associate_Mock,2026-08-15,Outbound,Did not verify,73
+e953ffff,Associate_Mock,2026-08-15,Outbound,Did not verify,976
+d527e3ce,Associate_Mock,2026-08-09,Outbound,Left voice mail,15
+ec01c6ec,Associate_Mock,2026-08-09,Inbound,Declined,1193
+d5bc090a,Associate_Mock,2026-08-11,Outbound,Left voice mail,44
+727d1170,Associate_Mock,2026-08-13,Outbound,Left voice mail,24
+c6dc534d,Associate_Mock,2026-08-11,Outbound,Left voice mail,8
+ba5a6cb1,Associate_Mock,2026-08-11,Inbound,Requested future call back,916
+097e1e8b,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),43
+4dc1d0be,Associate_Mock,2026-08-15,Outbound,Left voice mail,37
+6602bcf6,Associate_Mock,2026-08-12,Outbound,Left voice mail,15
+3fddf268,Associate_Mock,2026-08-10,Outbound,Left voice mail,42
+5064f754,Associate_Mock,2026-08-12,Inbound,Requested future call back,639
+60c10613,Associate_Mock,2026-08-13,Outbound,Scheduled appointment,922
+b3735b11,Associate_Mock,2026-08-11,Outbound,Opt out,504
+39cba2c5,Associate_Mock,2026-08-14,Outbound,Scheduled appointment,616
+547448bf,Associate_Mock,2026-08-12,Outbound,Left voice mail,29
+d7ad5e7f,Associate_Mock,2026-08-15,Outbound,Opt out,872
+a0e4129e,Associate_Mock,2026-08-11,Outbound,Requested future call back,263
+df1f3dbd,Associate_Mock,2026-08-11,Outbound,Left voice mail,14
+75902e44,Associate_Mock,2026-08-13,Outbound,Left voice mail,16
+4290c250,Associate_Mock,2026-08-15,Outbound,Left voice mail,27
+21cb47c6,Associate_Mock,2026-08-13,Outbound,Left voice mail,6
+1cdd4d73,Associate_Mock,2026-08-09,Outbound,Scheduled appointment,400
+5432262f,Associate_Mock,2026-08-09,Outbound,Scheduled group coaching series,1084
+d376d599,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),41
+bf1ec3ec,Associate_Mock,2026-08-12,Outbound,Requested future call back,377
+d385b144,Associate_Mock,2026-08-13,Outbound,Declined,1225
+a34d9891,Associate_Mock,2026-08-10,Outbound,Left voice mail,12
+4d418ca7,Associate_Mock,2026-08-12,Outbound,Scheduled appointment,219
+84a2fd6c,Associate_Mock,2026-08-15,Outbound,Opt out,693
+17a88cc7,Associate_Mock,2026-08-15,Inbound,Requested future call back,63
+ceca73e9,Associate_Mock,2026-08-10,Outbound,Left voice mail,31
+8337de4e,Associate_Mock,2026-08-11,Outbound,Did not verify,798
+f0d7d7b1,Associate_Mock,2026-08-15,Outbound,Left voice mail,14
+6f15f807,Associate_Mock,2026-08-12,Outbound,Requested future call back,88
+76e2f906,Associate_Mock,2026-08-09,Outbound,Scheduled appointment,1459
+49d254dc,Associate_Mock,2026-08-09,Outbound,Left voice mail,10
+6cd9fdfa,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),42
+4b14a9d9,Associate_Mock,2026-08-09,Outbound,Requested future call back,921
+7321aaef,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),35
+d01b87fa,Associate_Mock,2026-08-13,Outbound,Left voice mail,9
+2e6fa9e2,Associate_Mock,2026-08-09,Outbound,Left voice mail,7
+d806ef3c,Associate_Mock,2026-08-15,Outbound,Requested future call back,1273
+912cc753,Associate_Mock,2026-08-09,Outbound,Scheduled group coaching series,1316
+fda52c16,Associate_Mock,2026-08-12,Outbound,Left voice mail,5
+73a5b807,Associate_Mock,2026-08-12,Outbound,Requested future call back,685
+cf179661,Associate_Mock,2026-08-10,Outbound,Requested future call back,1488
+ad1b6506,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),13
+387f472c,Associate_Mock,2026-08-14,Outbound,Did not verify,1481
+5a890aa2,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),11
+8b3ca3fb,Associate_Mock,2026-08-11,Outbound,Opt out,622
+9366efd1,Associate_Mock,2026-08-12,Outbound,Did not verify,1307
+14fe31d3,Associate_Mock,2026-08-10,Outbound,Requested future call back,525
+73b717c0,Associate_Mock,2026-08-12,Outbound,Requested future call back,1420
+8c29fc16,Associate_Mock,2026-08-10,Outbound,Opt out,1498
+84a3a727,Associate_Mock,2026-08-13,Outbound,Left voice mail,12
+659f9795,Associate_Mock,2026-08-09,Outbound,Left voice mail,19
+d2ed18ec,Associate_Mock,2026-08-11,Inbound,Scheduled appointment,1129
+66d33deb,Associate_Mock,2026-08-11,Inbound,Opt out,108
+2c94ace6,Associate_Mock,2026-08-10,Outbound,No answer (vm full/busy),19
+28391af9,Associate_Mock,2026-08-11,Outbound,Left voice mail,31
+e4829da0,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),24
+a40fcb1c,Associate_Mock,2026-08-14,Outbound,No answer (vm full/busy),13
+390a5743,Associate_Mock,2026-08-10,Outbound,Left voice mail,37
+baf1d164,Associate_Mock,2026-08-11,Outbound,Left voice mail,45
+22851314,Associate_Mock,2026-08-12,Outbound,Scheduled appointment,597
+3863deb7,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),38
+8eac80ab,Associate_Mock,2026-08-13,Outbound,Left voice mail,17
+2c3864bf,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),12
+201a7f02,Associate_Mock,2026-08-10,Outbound,Did not verify,706
+0b755543,Associate_Mock,2026-08-10,Outbound,Left voice mail,42
+8628bd8a,Associate_Mock,2026-08-14,Inbound,Did not verify,68
+6bacfa6d,Associate_Mock,2026-08-12,Outbound,Requested future call back,976
+9542eb97,Associate_Mock,2026-08-10,Outbound,Scheduled appointment,1428
+5f1e8729,Associate_Mock,2026-08-10,Outbound,Opt out,937
+1e7d4667,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),19
+c62b17a6,Associate_Mock,2026-08-14,Outbound,Requested future call back,921
+dee676da,Associate_Mock,2026-08-14,Outbound,Opt out,203
+a8863c12,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),22
+61dc542b,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),10
+d130c203,Associate_Mock,2026-08-09,Inbound,Scheduled appointment,1381
+8916e04b,Associate_Mock,2026-08-11,Outbound,Opt out,685
+33cb5320,Associate_Mock,2026-08-09,Outbound,Declined,850
+011fff2e,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),20
+88315065,Associate_Mock,2026-08-13,Outbound,Opt out,281
+1cf624f9,Associate_Mock,2026-08-10,Outbound,Left voice mail,33
+ece8a0a5,Associate_Mock,2026-08-15,Outbound,Did not verify,1314
+fccca2e9,Associate_Mock,2026-08-15,Outbound,Left voice mail,43
+8a4d36b7,Associate_Mock,2026-08-10,Outbound,No answer (vm full/busy),14
+5802847b,Associate_Mock,2026-08-10,Outbound,Did not verify,515
+75218da0,Associate_Mock,2026-08-12,Outbound,Scheduled appointment,607
+ea7b8922,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),9
+ae20e9ed,Associate_Mock,2026-08-10,Outbound,Requested future call back,959
+a0750ade,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),10
+713613eb,Associate_Mock,2026-08-13,Outbound,Requested future call back,708
+edfa5472,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),23
+a9f46fde,Associate_Mock,2026-08-09,Inbound,Scheduled appointment,820
+713dc5df,Associate_Mock,2026-08-10,Outbound,Scheduled appointment,1350
+a494ce0d,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),26
+ad69704f,Associate_Mock,2026-08-14,Outbound,No answer (vm full/busy),30
+01b7c572,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),37
+984ada21,Associate_Mock,2026-08-10,Outbound,No answer (vm full/busy),27
+ed0779d4,Associate_Mock,2026-08-10,Outbound,No answer (vm full/busy),24
+339b9f8a,Associate_Mock,2026-08-14,Outbound,Left voice mail,7
+fea1fb22,Associate_Mock,2026-08-13,Outbound,Left voice mail,36
+e1132710,Associate_Mock,2026-08-11,Outbound,Requested future call back,1043
+905e08a5,Associate_Mock,2026-08-15,Outbound,Live transfer,195
+32774f7e,Associate_Mock,2026-08-12,Outbound,Scheduled appointment,1323
+022778d9,Associate_Mock,2026-08-12,Outbound,No answer (vm full/busy),39
+7a342e2a,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),17
+5f4f7a7c,Associate_Mock,2026-08-12,Outbound,No answer (vm full/busy),13
+f4f22f8e,Associate_Mock,2026-08-15,Outbound,Scheduled group coaching series,1420
+5fb078d5,Associate_Mock,2026-08-12,Outbound,Left voice mail,43
+04dc8d9a,Associate_Mock,2026-08-12,Outbound,Requested future call back,877
+c0370f22,Associate_Mock,2026-08-13,Outbound,Declined,1088
+f09fe103,Associate_Mock,2026-08-15,Outbound,Left voice mail,15
+9e93095b,Associate_Mock,2026-08-09,Outbound,Left voice mail,27
+0e32d390,Associate_Mock,2026-08-15,Outbound,Did not verify,518
+574f275b,Associate_Mock,2026-08-12,Outbound,Opt out,234
+18444234,Associate_Mock,2026-08-15,Inbound,Live transfer,139
+b9f335e0,Associate_Mock,2026-08-15,Outbound,Scheduled appointment,1346
+65688da3,Associate_Mock,2026-08-09,Outbound,Scheduled appointment,658
+3b8f77a4,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),23
+3d30aa2e,Associate_Mock,2026-08-12,Outbound,Left voice mail,13
+739d884f,Associate_Mock,2026-08-12,Outbound,Scheduled appointment,659
+a5369bc5,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),16
+af4e4bda,Associate_Mock,2026-08-13,Outbound,Left voice mail,8
+6c3aa0bf,Associate_Mock,2026-08-12,Outbound,Live transfer,352
+e309c544,Associate_Mock,2026-08-10,Outbound,Did not verify,861
+7d161f83,Associate_Mock,2026-08-09,Inbound,Requested future call back,1242
+532842b0,Associate_Mock,2026-08-10,Outbound,Requested future call back,202
+d871f3d1,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),19
+301ec097,Associate_Mock,2026-08-14,Outbound,No answer (vm full/busy),21
+cdbd5868,Associate_Mock,2026-08-11,Outbound,Requested future call back,1196
+13584e4b,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),18
+caf0fbb8,Associate_Mock,2026-08-09,Outbound,Left voice mail,23
+4a9520ab,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),17
+99602f7b,Associate_Mock,2026-08-10,Inbound,Requested future call back,691
+de6eaa07,Associate_Mock,2026-08-09,Outbound,Live transfer,403
+d846a494,Associate_Mock,2026-08-14,Outbound,Left voice mail,16
+9f884616,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),31
+2d45bdec,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),37
+b9c2aae2,Associate_Mock,2026-08-10,Outbound,No answer (vm full/busy),18
+b75b4c35,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),17
+4be60d97,Associate_Mock,2026-08-15,Outbound,Left voice mail,22
+80e48d5f,Associate_Mock,2026-08-09,Outbound,Scheduled appointment,1154
+6b9e56cb,Associate_Mock,2026-08-12,Outbound,Did not verify,952
+7c4e93be,Associate_Mock,2026-08-12,Outbound,No answer (vm full/busy),12
+1ead5f8f,Associate_Mock,2026-08-10,Outbound,Did not verify,1232
+2dfeb46f,Associate_Mock,2026-08-14,Outbound,Requested future call back,674
+e15ebad1,Associate_Mock,2026-08-14,Outbound,Did not verify,674
+0963359c,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),19
+1cc8ba45,Associate_Mock,2026-08-12,Outbound,No answer (vm full/busy),37
+0d272d4a,Associate_Mock,2026-08-14,Outbound,No answer (vm full/busy),35
+ee9bbff5,Associate_Mock,2026-08-11,Outbound,Left voice mail,5
+40fd4220,Associate_Mock,2026-08-15,Outbound,Opt out,1200
+3d3f9a8d,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),14
+dcb22724,Associate_Mock,2026-08-14,Outbound,Left voice mail,7
+bb4ba0d8,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),32
+3a25903f,Associate_Mock,2026-08-11,Outbound,Opt out,219
+9a5c6583,Associate_Mock,2026-08-10,Outbound,Left voice mail,45
+715df070,Associate_Mock,2026-08-09,Outbound,Scheduled appointment,220
+0681f68f,Associate_Mock,2026-08-09,Outbound,Left voice mail,26
+f846230a,Associate_Mock,2026-08-10,Outbound,Did not verify,979
+7f372f28,Associate_Mock,2026-08-09,Outbound,Scheduled appointment,1485
+3e125a06,Associate_Mock,2026-08-14,Outbound,Left voice mail,22
+181ca748,Associate_Mock,2026-08-15,Outbound,Live transfer,904
+b80b06ec,Associate_Mock,2026-08-15,Outbound,Left voice mail,11
+21b296bb,Associate_Mock,2026-08-10,Outbound,Requested future call back,1395
+c3bfed04,Associate_Mock,2026-08-13,Inbound,Declined,599
+86fae072,Associate_Mock,2026-08-09,Inbound,Live transfer,1167
+f55e0333,Associate_Mock,2026-08-12,Outbound,Opt out,187
+7fa05a6c,Associate_Mock,2026-08-14,Inbound,Scheduled group coaching series,88
+56f5bcb8,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),34
+9cd53b49,Associate_Mock,2026-08-12,Outbound,No answer (vm full/busy),11
+87cae91b,Associate_Mock,2026-08-15,Outbound,Did not verify,704
+98cef985,Associate_Mock,2026-08-12,Outbound,Left voice mail,22
+7c05417e,Associate_Mock,2026-08-14,Inbound,Requested future call back,62
+39ad9837,Associate_Mock,2026-08-14,Outbound,Left voice mail,18
+53aac0e2,Associate_Mock,2026-08-14,Outbound,No answer (vm full/busy),19
+5c4c4b08,Associate_Mock,2026-08-11,Outbound,Requested future call back,1251
+5f153338,Associate_Mock,2026-08-13,Outbound,Requested future call back,347
+45411983,Associate_Mock,2026-08-10,Outbound,Did not verify,347
+1967657e,Associate_Mock,2026-08-12,Inbound,Did not verify,1376
+f217728e,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),15
+410ff1c5,Associate_Mock,2026-08-13,Outbound,Live transfer,699
+2dd0576f,Associate_Mock,2026-08-09,Outbound,Requested future call back,400
+8eb2d515,Associate_Mock,2026-08-15,Outbound,Declined,617
+32219202,Associate_Mock,2026-08-11,Outbound,Left voice mail,28
+9318194b,Associate_Mock,2026-08-15,Outbound,Did not verify,289
+ea71b8de,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),12
+d612e3b9,Associate_Mock,2026-08-09,Outbound,Requested future call back,976
+d14f3628,Associate_Mock,2026-08-14,Outbound,Scheduled appointment,318
+230f510a,Associate_Mock,2026-08-12,Outbound,Live transfer,832
+92831242,Associate_Mock,2026-08-12,Outbound,No answer (vm full/busy),32
+547ab748,Associate_Mock,2026-08-15,Inbound,Opt out,1145
+aa1a4584,Associate_Mock,2026-08-11,Outbound,Left voice mail,10
+12a9f4ad,Associate_Mock,2026-08-11,Inbound,Did not verify,659
+33ba2d6f,Associate_Mock,2026-08-09,Outbound,Requested future call back,640
+34e736cc,Associate_Mock,2026-08-09,Outbound,Scheduled appointment,167
+fa6b3fb3,Associate_Mock,2026-08-13,Outbound,Scheduled appointment,160
+71c82f43,Associate_Mock,2026-08-14,Outbound,Did not verify,201
+36d51ef5,Associate_Mock,2026-08-13,Inbound,Did not verify,895
+de876f47,Associate_Mock,2026-08-15,Outbound,Scheduled appointment,1245
+ca756b46,Associate_Mock,2026-08-13,Outbound,Did not verify,486
+0a889ff6,Associate_Mock,2026-08-12,Outbound,Opt out,172
+42e02bac,Associate_Mock,2026-08-14,Outbound,Left voice mail,30
+bcee65d3,Associate_Mock,2026-08-10,Outbound,Requested future call back,915
+f1bf5298,Associate_Mock,2026-08-14,Outbound,Left voice mail,26
+62e3e40b,Associate_Mock,2026-08-15,Outbound,Left voice mail,26
+f980a7ef,Associate_Mock,2026-08-09,Outbound,Did not verify,434
+8394c09c,Associate_Mock,2026-08-15,Outbound,Requested future call back,986
+ef37d8ed,Associate_Mock,2026-08-11,Outbound,Left voice mail,29
+af96c50b,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),16
+9b276329,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),19
+6f4753e2,Associate_Mock,2026-08-11,Outbound,Left voice mail,40
+25d8b6a5,Associate_Mock,2026-08-12,Outbound,Left voice mail,8
+98c7cf98,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),32
+6212483c,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),40
+9b8d2ad6,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),15
+449c27da,Associate_Mock,2026-08-14,Inbound,Requested future call back,506
+f0634b47,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),5
+6a291ce7,Associate_Mock,2026-08-11,Outbound,Requested future call back,912
+5d4b22e5,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),38
+ab89d469,Associate_Mock,2026-08-14,Outbound,Left voice mail,42
+a4576389,Associate_Mock,2026-08-14,Outbound,Opt out,87
+6cd43c52,Associate_Mock,2026-08-10,Outbound,Scheduled appointment,448
+d9acdf52,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),31
+d2a75151,Associate_Mock,2026-08-12,Outbound,Left voice mail,26
+dab9f591,Associate_Mock,2026-08-09,Outbound,Live transfer,1420
+8417a2b3,Associate_Mock,2026-08-09,Outbound,Declined,910
+07a13672,Associate_Mock,2026-08-10,Outbound,Left voice mail,33
+508d5b22,Associate_Mock,2026-08-14,Outbound,Left voice mail,26
+bfcded82,Associate_Mock,2026-08-10,Outbound,Left voice mail,5
+91be78e8,Associate_Mock,2026-08-13,Outbound,Did not verify,424
+20256bb7,Associate_Mock,2026-08-12,Outbound,No answer (vm full/busy),10
+156d7365,Associate_Mock,2026-08-12,Outbound,Left voice mail,42
+acab53ae,Associate_Mock,2026-08-12,Outbound,Left voice mail,30
+8fcba095,Associate_Mock,2026-08-15,Outbound,Left voice mail,7
+af6faaca,Associate_Mock,2026-08-12,Outbound,Left voice mail,39
+47852816,Associate_Mock,2026-08-11,Outbound,Did not verify,413
+e4cd6b77,Associate_Mock,2026-08-14,Inbound,Requested future call back,1246
+a058d103,Associate_Mock,2026-08-11,Outbound,Scheduled appointment,410
+1870a505,Associate_Mock,2026-08-10,Outbound,Did not verify,717
+d6b9bc3e,Associate_Mock,2026-08-12,Outbound,Requested future call back,810
+25f34a10,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),23
+f7e3328d,Associate_Mock,2026-08-10,Outbound,Opt out,490
+ed951330,Associate_Mock,2026-08-09,Outbound,Left voice mail,40
+e3c0168f,Associate_Mock,2026-08-09,Outbound,Scheduled group coaching series,714
+57408bd8,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),41
+2b95ad47,Associate_Mock,2026-08-12,Outbound,No answer (vm full/busy),27
+3c80bb44,Associate_Mock,2026-08-13,Outbound,Live transfer,193
+9d0ddff5,Associate_Mock,2026-08-11,Outbound,Left voice mail,27
+d90f5314,Associate_Mock,2026-08-10,Outbound,Did not verify,860
+45f93e03,Associate_Mock,2026-08-11,Outbound,Scheduled group coaching series,1100
+80350a68,Associate_Mock,2026-08-09,Outbound,Scheduled appointment,483
+c902f14b,Associate_Mock,2026-08-10,Outbound,Requested future call back,595
+bff26c03,Associate_Mock,2026-08-10,Outbound,No answer (vm full/busy),12
+1e39746a,Associate_Mock,2026-08-11,Outbound,Did not verify,1166
+d3b1e324,Associate_Mock,2026-08-12,Outbound,Opt out,185
+2a9e004e,Associate_Mock,2026-08-15,Outbound,Declined,291
+c454bf16,Associate_Mock,2026-08-14,Outbound,Scheduled appointment,435
+d1a1efd0,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),34
+7b12b292,Associate_Mock,2026-08-09,Outbound,Left voice mail,30
+5e340d10,Associate_Mock,2026-08-15,Outbound,Left voice mail,21
+f35e6a8f,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),29
+bc3ba7ef,Associate_Mock,2026-08-10,Outbound,Left voice mail,32
+4df39dbb,Associate_Mock,2026-08-10,Outbound,Requested future call back,526
+c0b57159,Associate_Mock,2026-08-12,Outbound,Requested future call back,357
+4fd8391d,Associate_Mock,2026-08-11,Outbound,Scheduled group coaching series,835
+8ab002f7,Associate_Mock,2026-08-11,Inbound,Scheduled appointment,1084
+2cec68cc,Associate_Mock,2026-08-11,Outbound,Left voice mail,11
+0b076f40,Associate_Mock,2026-08-11,Outbound,Scheduled appointment,681
+09286d6a,Associate_Mock,2026-08-13,Outbound,Live transfer,154
+4bfdee8d,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),24
+08307372,Associate_Mock,2026-08-15,Outbound,Scheduled group coaching series,861
+b084be9a,Associate_Mock,2026-08-12,Outbound,Left voice mail,38
+54702f50,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),14
+de415536,Associate_Mock,2026-08-10,Outbound,Left voice mail,40
+1f423667,Associate_Mock,2026-08-10,Inbound,Scheduled appointment,1299
+f78247a2,Associate_Mock,2026-08-09,Outbound,Left voice mail,11
+e83f49ed,Associate_Mock,2026-08-12,Outbound,No answer (vm full/busy),14
+d1eb3bd7,Associate_Mock,2026-08-10,Outbound,Did not verify,431
+e501de06,Associate_Mock,2026-08-11,Outbound,Scheduled appointment,270
+5406de65,Associate_Mock,2026-08-15,Outbound,Scheduled appointment,614
+76e050ab,Associate_Mock,2026-08-09,Outbound,Left voice mail,20
+16d70b5a,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),45
+e377c9ec,Associate_Mock,2026-08-10,Outbound,Scheduled appointment,89
+ec2c554c,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),24
+910d0850,Associate_Mock,2026-08-10,Outbound,No answer (vm full/busy),29
+e881462b,Associate_Mock,2026-08-09,Outbound,Requested future call back,1109
+dbcfb791,Associate_Mock,2026-08-13,Outbound,Opt out,561
+07283bbe,Associate_Mock,2026-08-09,Outbound,Left voice mail,27
+fb19824d,Associate_Mock,2026-08-10,Outbound,Left voice mail,24
+e577a443,Associate_Mock,2026-08-15,Outbound,Left voice mail,37
+8f1ee070,Associate_Mock,2026-08-10,Outbound,Scheduled appointment,179
+a18593b5,Associate_Mock,2026-08-10,Outbound,Opt out,388
+a1633e6e,Associate_Mock,2026-08-11,Outbound,Left voice mail,32
+c5377c41,Associate_Mock,2026-08-15,Outbound,Requested future call back,1146
+454677d0,Associate_Mock,2026-08-14,Outbound,No answer (vm full/busy),45
+1adf0cc6,Associate_Mock,2026-08-15,Outbound,Scheduled appointment,1492
+51309a79,Associate_Mock,2026-08-12,Outbound,Left voice mail,44
+aa75a589,Associate_Mock,2026-08-12,Outbound,Left voice mail,7
+483b66ae,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),9
+20dd3ae9,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),45
+cfe68182,Associate_Mock,2026-08-15,Outbound,Requested future call back,1228
+86d33f04,Associate_Mock,2026-08-15,Outbound,Left voice mail,8
+2bebdbc2,Associate_Mock,2026-08-14,Inbound,Opt out,837
+b3c8caef,Associate_Mock,2026-08-14,Outbound,Left voice mail,23
+63cedf85,Associate_Mock,2026-08-13,Outbound,Requested future call back,528
+b10bfd7d,Associate_Mock,2026-08-11,Outbound,Requested future call back,1130
+57615f58,Associate_Mock,2026-08-12,Outbound,No answer (vm full/busy),45
+052c7aec,Associate_Mock,2026-08-10,Outbound,Left voice mail,35
+fcd4de85,Associate_Mock,2026-08-13,Inbound,Requested future call back,1405
+59303021,Associate_Mock,2026-08-10,Outbound,Requested future call back,1341
+d8b4ebc2,Associate_Mock,2026-08-09,Inbound,Scheduled appointment,343
+32e0b0e8,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),13
+5954c631,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),5
+d5bc05b1,Associate_Mock,2026-08-10,Outbound,Scheduled appointment,265
+5210db56,Associate_Mock,2026-08-12,Outbound,Live transfer,952
+e863b351,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),15
+c0d3bd34,Associate_Mock,2026-08-11,Outbound,Did not verify,875
+caa2df22,Associate_Mock,2026-08-10,Outbound,Live transfer,845
+27406e81,Associate_Mock,2026-08-09,Outbound,Left voice mail,33
+65ce02fa,Associate_Mock,2026-08-10,Outbound,Did not verify,1328
+a13e463f,Associate_Mock,2026-08-10,Inbound,Did not verify,1144
+5e8bee30,Associate_Mock,2026-08-14,Outbound,No answer (vm full/busy),29
+2aad0969,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),31
+968fb41b,Associate_Mock,2026-08-09,Outbound,Scheduled appointment,650
+2af20122,Associate_Mock,2026-08-14,Outbound,No answer (vm full/busy),24
+a83eec7c,Associate_Mock,2026-08-15,Outbound,Scheduled appointment,90
+b3e70265,Associate_Mock,2026-08-09,Outbound,Did not verify,802
+40052e50,Associate_Mock,2026-08-10,Outbound,No answer (vm full/busy),10
+22972cfd,Associate_Mock,2026-08-12,Outbound,No answer (vm full/busy),38
+f56fe696,Associate_Mock,2026-08-11,Outbound,Requested future call back,1011
+09735a1d,Associate_Mock,2026-08-15,Outbound,Declined,1263
+b26457b3,Associate_Mock,2026-08-13,Outbound,Left voice mail,42
+948bc4bb,Associate_Mock,2026-08-15,Outbound,Left voice mail,34
+58bdf1b6,Associate_Mock,2026-08-14,Outbound,Opt out,605
+9f336675,Associate_Mock,2026-08-15,Outbound,Declined,940
+ee07e2dc,Associate_Mock,2026-08-10,Outbound,Requested future call back,254
+627e113d,Associate_Mock,2026-08-10,Outbound,Scheduled appointment,259
+7b9c4ff4,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),11
+41d7bce6,Associate_Mock,2026-08-13,Outbound,Declined,65
+664bffbc,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),34
+be1bc4d4,Associate_Mock,2026-08-12,Outbound,No answer (vm full/busy),11
+fd7aa46a,Associate_Mock,2026-08-13,Outbound,Left voice mail,14
+6a8e72a2,Associate_Mock,2026-08-14,Outbound,No answer (vm full/busy),18
+e23fd06f,Associate_Mock,2026-08-09,Outbound,Did not verify,522
+d594feaf,Associate_Mock,2026-08-14,Outbound,No answer (vm full/busy),7
+0682b5c6,Associate_Mock,2026-08-14,Outbound,Scheduled appointment,879
+e25dc440,Associate_Mock,2026-08-15,Outbound,Requested future call back,846
+7069e421,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),18
+7585ea5f,Associate_Mock,2026-08-10,Outbound,Did not verify,205
+2996c619,Associate_Mock,2026-08-12,Outbound,Did not verify,722
+976c4e18,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),34
+969a9757,Associate_Mock,2026-08-09,Outbound,Left voice mail,41
+870bc246,Associate_Mock,2026-08-11,Outbound,Scheduled appointment,1428
+62088a24,Associate_Mock,2026-08-12,Inbound,Opt out,89
+9877d7a5,Associate_Mock,2026-08-13,Outbound,Scheduled appointment,1417
+9e95aa24,Associate_Mock,2026-08-10,Outbound,Did not verify,932
+0d7a36d0,Associate_Mock,2026-08-09,Outbound,Did not verify,482
+927541d7,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),20
+52da0400,Associate_Mock,2026-08-11,Outbound,Left voice mail,37
+5bd2a1fe,Associate_Mock,2026-08-12,Outbound,No answer (vm full/busy),34
+c3c42ab4,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),6
+22cb9f10,Associate_Mock,2026-08-11,Outbound,Left voice mail,24
+43ab2923,Associate_Mock,2026-08-13,Outbound,Scheduled group coaching series,827
+3c3b7bb9,Associate_Mock,2026-08-14,Outbound,Live transfer,252
+e13707a8,Associate_Mock,2026-08-09,Outbound,Left voice mail,20
+8ac606f4,Associate_Mock,2026-08-14,Inbound,Requested future call back,1270
+3785dd7b,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),45
+7ff8320b,Associate_Mock,2026-08-15,Outbound,Did not verify,1058
+6be46510,Associate_Mock,2026-08-12,Outbound,Opt out,1123
+ca3a6056,Associate_Mock,2026-08-14,Outbound,Live transfer,871
+3a1bf211,Associate_Mock,2026-08-12,Outbound,Scheduled appointment,1195
+a6d7e755,Associate_Mock,2026-08-10,Inbound,Scheduled appointment,345
+e0760100,Associate_Mock,2026-08-14,Inbound,Requested future call back,1114
+42682ed5,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),9
+ec5e72d6,Associate_Mock,2026-08-10,Outbound,Did not verify,442
+6ade9b80,Associate_Mock,2026-08-11,Outbound,Left voice mail,43
+839e4ad3,Associate_Mock,2026-08-14,Outbound,Left voice mail,8
+7366ff65,Associate_Mock,2026-08-10,Outbound,Scheduled appointment,184
+a1a795ed,Associate_Mock,2026-08-13,Outbound,Requested future call back,1314
+598eb899,Associate_Mock,2026-08-14,Outbound,Opt out,1231
+ec15cc9d,Associate_Mock,2026-08-14,Outbound,Left voice mail,6
+d0cde673,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),37
+ddcd4684,Associate_Mock,2026-08-15,Outbound,Left voice mail,5
+d8e2c9ba,Associate_Mock,2026-08-11,Outbound,Left voice mail,10
+0c873c86,Associate_Mock,2026-08-12,Outbound,Left voice mail,44
+37e2467c,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),39
+c0ddf5c3,Associate_Mock,2026-08-11,Outbound,Left voice mail,14
+50680827,Associate_Mock,2026-08-14,Outbound,Opt out,1455
+a34c74f1,Associate_Mock,2026-08-10,Outbound,Requested future call back,596
+59b4e737,Associate_Mock,2026-08-10,Outbound,No answer (vm full/busy),39
+84e30150,Associate_Mock,2026-08-11,Outbound,Left voice mail,31
+bc6ef7f0,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),22
+474cfad8,Associate_Mock,2026-08-15,Outbound,Did not verify,717
+1bcc8883,Associate_Mock,2026-08-12,Outbound,Did not verify,1428
+3a25c895,Associate_Mock,2026-08-13,Outbound,Requested future call back,744
+c7e6bf0e,Associate_Mock,2026-08-12,Outbound,Left voice mail,44
+92536f90,Associate_Mock,2026-08-15,Outbound,Opt out,262
+ada4bc21,Associate_Mock,2026-08-15,Outbound,No answer (vm full/busy),25
+12a06163,Associate_Mock,2026-08-14,Outbound,Requested future call back,1381
+88728b73,Associate_Mock,2026-08-14,Outbound,Live transfer,785
+ada5a5c1,Associate_Mock,2026-08-09,Outbound,Left voice mail,42
+0168d3fb,Associate_Mock,2026-08-13,Outbound,Left voice mail,45
+eeac20e8,Associate_Mock,2026-08-09,Outbound,Declined,158
+ccd95c5b,Associate_Mock,2026-08-09,Inbound,Declined,988
+6a62e08e,Associate_Mock,2026-08-12,Outbound,Scheduled appointment,300
+d867dc1e,Associate_Mock,2026-08-13,Outbound,Did not verify,890
+1c0ef919,Associate_Mock,2026-08-09,Outbound,Left voice mail,42
+675cb390,Associate_Mock,2026-08-11,Outbound,Left voice mail,32
+fef76f08,Associate_Mock,2026-08-09,Outbound,No answer (vm full/busy),32
+1c865175,Associate_Mock,2026-08-12,Outbound,Did not verify,229
+5f27f1a3,Associate_Mock,2026-08-14,Outbound,Left voice mail,44
+e092c6c5,Associate_Mock,2026-08-09,Outbound,Declined,763
+9b21f1b3,Associate_Mock,2026-08-10,Outbound,Live transfer,424
+0acd31e0,Associate_Mock,2026-08-15,Outbound,Scheduled group coaching series,902
+a23c09b8,Associate_Mock,2026-08-12,Outbound,No answer (vm full/busy),22
+6417a45e,Associate_Mock,2026-08-09,Outbound,Scheduled appointment,1071
+a5d531c4,Associate_Mock,2026-08-14,Outbound,Left voice mail,7
+788dbbd4,Associate_Mock,2026-08-09,Outbound,Scheduled appointment,1352
+4a2482e6,Associate_Mock,2026-08-12,Outbound,Requested future call back,829
+e65cc53c,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),31
+14a4193e,Associate_Mock,2026-08-13,Outbound,Opt out,1500
+785d8cad,Associate_Mock,2026-08-14,Outbound,Scheduled appointment,1051
+78c2f6ce,Associate_Mock,2026-08-12,Outbound,Left voice mail,37
+73d4e79b,Associate_Mock,2026-08-14,Outbound,Did not verify,939
+47bf6296,Associate_Mock,2026-08-12,Inbound,Scheduled appointment,1081
+4fbb230e,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),44
+cb532e06,Associate_Mock,2026-08-12,Inbound,Requested future call back,270
+b20961f2,Associate_Mock,2026-08-12,Outbound,Left voice mail,19
+2e249aa9,Associate_Mock,2026-08-11,Outbound,Left voice mail,15
+c6bb6ce0,Associate_Mock,2026-08-12,Outbound,Left voice mail,6
+3c4347b1,Associate_Mock,2026-08-10,Outbound,No answer (vm full/busy),18
+e5648bf3,Associate_Mock,2026-08-14,Outbound,Scheduled group coaching series,498
+e094899a,Associate_Mock,2026-08-13,Inbound,Requested future call back,1450
+d38d8bec,Associate_Mock,2026-08-10,Outbound,Left voice mail,41
+9c35edd4,Associate_Mock,2026-08-14,Outbound,Left voice mail,44
+bb229be1,Associate_Mock,2026-08-13,Outbound,No answer (vm full/busy),41
+f966d90b,Associate_Mock,2026-08-10,Outbound,Scheduled group coaching series,1007
+dc05f2cb,Associate_Mock,2026-08-10,Outbound,Left voice mail,12
+00bca8b0,Associate_Mock,2026-08-15,Outbound,Scheduled appointment,706
+450cd79e,Associate_Mock,2026-08-13,Outbound,Did not verify,258
+809f2f6e,Associate_Mock,2026-08-14,Outbound,Left voice mail,7
+9e2673ac,Associate_Mock,2026-08-15,Outbound,Scheduled group coaching series,317
+d6f55eb7,Associate_Mock,2026-08-15,Outbound,Left voice mail,36
+fa448b16,Associate_Mock,2026-08-12,Outbound,Requested future call back,281
+d78f4e89,Associate_Mock,2026-08-13,Outbound,Did not verify,1467
+c7ac9862,Associate_Mock,2026-08-12,Outbound,Left voice mail,41
+efe9189d,Associate_Mock,2026-08-10,Outbound,Left voice mail,15
+7b5327a3,Associate_Mock,2026-08-11,Outbound,No answer (vm full/busy),33
